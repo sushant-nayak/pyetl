@@ -1,0 +1,18 @@
+{
+  "name": "node-python-etl",
+  "version": "0.1.0",
+  "description": "Node.js project that runs a Python ETL for CSV files (extract, validate, transform, load to text).",
+  "main": "src/run_etl.js",
+  "scripts": {
+    "start": "node src/run_etl.js",
+    "etl": "node src/run_etl.js",
+    "etl:csv": "node src/run_etl.js --format csv",
+    "etl:json": "node src/run_etl.js --format json",
+    "etl:text": "node src/run_etl.js --format text"
+  },
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
